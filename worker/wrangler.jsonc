@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "margin-club",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "vars": {
+    // Paste the mainnet address here after deploying (same value as web/src/config.ts).
+    "CONTRACT": "",
+    "RPC_URL": "https://rpc.botchain.ai",
+    // Comma-separated origins allowed to call this Worker.
+    "ALLOWED_ORIGINS": "http://localhost:5173"
+  },
+  // ANTHROPIC_API_KEY is a secret:  npx wrangler secret put ANTHROPIC_API_KEY
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "6771", "simple": { "limit": 6, "period": 60 } }]
+}

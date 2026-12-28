@@ -1,0 +1,32 @@
+{
+  "name": "margin-club-web",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "deploy": "vite --open /deploy.html",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "fern": "node rive/build-fern.mjs"
+  },
+  "dependencies": {
+    "@fontsource/besley": "^6.0.0",
+    "@fontsource/caveat": "^6.0.1",
+    "@fontsource/dm-sans": "^6.0.0",
+    "@gsap/react": "^2.1.2",
+    "@rive-app/canvas-lite": "^2.61.0",
+    "ethers": "^6.18.0",
+    "gsap": "^3.15.1",
+    "ics": "^3.14.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "type": "module",
+  "private": true
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+contracts/artifacts/
+contracts/cache/
+.wrangler/
+.dev.vars*
+.env*
+.DS_Store
